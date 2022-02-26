@@ -11,6 +11,8 @@ _For #rows(3) you could have used #size(9*3)._
 
 ![](https://i.imgur.com/bzmLtCJ.png)
 
+_#build() at the end requires a JavaPlugin. Just pass an instance to your main class there._
+
 Here is a list of the functions that do not need to be used:
 * **#delay**
 * **#openDelay**
