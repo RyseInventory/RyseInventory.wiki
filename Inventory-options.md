@@ -3,7 +3,7 @@ Each inventory can have custom options. These options make it so that while the 
 * Here we have a normal inventory. What we focus on is the **#options(InventoryOptions)** function.
 * As we can see, the inventory has been given the **NO_DAMAGE** option. As a result, the player will not receive any damage as long as the inventory is open. 
 
-_Alle möglichen Optionen findest du unten in der Tabelle_
+_You can find all possible options in the table below_
 
 ![](https://i.imgur.com/yKlwAej.png)
 
