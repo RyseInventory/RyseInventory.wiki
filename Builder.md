@@ -1,4 +1,4 @@
-The builder has many options. Some of them you have to include. For example, you always have to set the title. Then there are optional functions like closeAble that do not have to be called for every builder.
+The builder has many options. Some of them you have to include. For example, you always have to set the title. Then there are optional functions like preventClose that do not have to be called for every builder.
 
 Here is a list of the functions that must be used:
 * **#rows** or **#size**
