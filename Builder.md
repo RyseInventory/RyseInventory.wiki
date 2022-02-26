@@ -31,7 +31,7 @@ To know what each function does and why you should use it, here is a table with 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
 | rows  | with rows you can set how many rows the inventory should have. **Maximum** are 6 rows.   | Should it have one row? Then you pass **#rows(1)**.
-| size  | size is the same as rows. Only here you pass the total size of the inventory again, just like when creating an inventory  | You want an inventory with a size of 1 row? Pass **#size(9)**.
+| size  | size is the same as rows. Only here you pass the total size of the inventory again, just like when creating an inventory  | You want an inventory with a size of 1 row? Pass **#size(9)**. A normal chest inventory always has **9 slots per row**. You can't somehow use 3 slots so #size(3).
 | title  | This function is self-evident. Just pass the inventory name.  | **#title("Main Inventory")**
 | provider  | The provider enables the 2 methods within an interface. One method is optional and it is #update(Player, InventoryContents). The other method #init(Player, InventoryContents) is always implemented. Within this init method the user will be able to put all his items into the inventory.  | **#provider(new InventoryProvider() {])** After that implement methods.
 | manager | The InventoryManager is only there to ensure that important data is loaded and that the events work properly.  | #manager(yourManager)
