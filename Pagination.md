@@ -2,7 +2,7 @@ What is pagination and why do I need it?
 
 * Pagination is responsible for the pages. So he decides when there must be a 2 page. For the pagination to work, the user must make settings that are different for everyone.
 
-_For pagination you also need a SlotIterator. You can find everything about the SlotIterator here(LINK SOONTM)_
+_For pagination you also need a SlotIterator. You can find everything about the SlotIterator [here](https://github.com/Rysefoxx/RyseInventory/wiki/SlotIterator)_
 
 ## How do I get the pagination?
 * Just call **InventoryContents#pagination()**. The return value is the pagination.
@@ -38,7 +38,7 @@ Don't forget to assign the SlotIterator to the Pagination.
 
 ![](https://i.imgur.com/cio29DT.png)
 
-_You need more information? Go to the SlotIterator topic._
+_You need more information? Go to the SlotIterator topic or [click here](https://github.com/Rysefoxx/RyseInventory/wiki/SlotIterator)_
 
 ## Final code
 
