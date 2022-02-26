@@ -7,7 +7,7 @@ But what does a simple SlotIterator look like and what functions do and what are
 The standard SlotIterator always has this structure. The used methods need every SlotIterator.
 _Apart from #slot(Integer) you can also use #slot(row, column)._
 
-* SlotIterator.builder() is needed to call the builder.
+* **SlotIterator.builder()** is needed to call the builder.
 * With **#slot(Integer)** you specify where the SlotIterator should start to put the elements in the pagination list into the inventory.
 * With **#type(SlotIteratorType)** you simply specify whether the items should be set vertically or horizontally.
 * Finally **#build()** to go from the builder to the SlotIterator.
