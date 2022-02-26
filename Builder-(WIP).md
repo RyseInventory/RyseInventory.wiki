@@ -28,11 +28,23 @@ Here is a list of the functions that do not need to be used:
 
 To know what each function does and why you should use it, here is a table with a description.
 
-| Function  | Description |
-| ------------- | ------------- |
-| rows  | with rows you can set how many rows the inventory should have. Should it have one row? Then you pass **#rows(1)**. **Maximum** are 6 rows.   |
-| size  | size is the same as rows. Only here you pass the total size of the inventory again, just like when creating an inventory. You want an inventory with a size of 1 row? Pass #size(9).  |
-| title  | This function is self-evident. Just pass the inventory name.  |
-| provider  | The provider enables the 2 methods within an interface. One method is optional and it is #update(Player, InventoryContents). The other method #init(Player, InventoryContents) is always implemented. Within this init method the user will be able to put all his items into the inventory.  |
-| manager | The InventoryManager is only there to ensure that important data is loaded and that the events work properly.  |
-| delay | With this function you can adjust the delay of the scheduler. It is specified in seconds. For example, if you want a scheduler that should start after 5 seconds, you pass #delay(5)  |
+| Function  | Description | Example |
+| ------------- | ------------- | ------------- |
+| rows  | with rows you can set how many rows the inventory should have. **Maximum** are 6 rows.   | Should it have one row? Then you pass **#rows(1)**.
+| size  | size is the same as rows. Only here you pass the total size of the inventory again, just like when creating an inventory  | You want an inventory with a size of 1 row? Pass **#size(9)**.
+| title  | This function is self-evident. Just pass the inventory name.  | **#title("Main Inventory")**
+| provider  | The provider enables the 2 methods within an interface. One method is optional and it is #update(Player, InventoryContents). The other method #init(Player, InventoryContents) is always implemented. Within this init method the user will be able to put all his items into the inventory.  | **#provider(new InventoryProvider() {])** After that implement methods.
+| manager | The InventoryManager is only there to ensure that important data is loaded and that the events work properly.  | #manager(yourManager)
+| delay | With this function you can adjust the delay of the scheduler. It is specified in seconds.  | If you want a scheduler that should start after 5 seconds, you pass **#delay(5)**.
+| openDelay | This function opens the inventory with a delay. The transfer takes place in seconds.  | If you want the inventory to be opened in 10 seconds, you have to pass **#openDelay(10)**.
+| period | With this function you can change the period of the scheduler. The transfer takes place in seconds.  | If you want a scheduler that ticks only every 10 seconds you pass **#period(10)**.
+| closeAfter | With this function you can set after how many seconds the inventory should close automatically.   | Do you want the inventory to close after 1 minute? Pass **#closeAfter(60)**.
+| ignoreClickEvent | This method can be used to ignore already defined InventoryClickEvent.   | If the InventoryClickEvent is ignored, you can also take the items out of the inventory.
+| identifier | With an identification you can get the inventory back later via the InventoryManager.  | If you want to give your inventory the ID "Test" it would look like this: **#identifier("Test")**. Through the manager you can get the inventory. **InventoryManager#getInventory(Object)**.
+| listener | With this function you can create your own events based on the inventory. Note that not all events will work.  | #listener(new EventCreator<>(InventoryClickEvent.class), Consumer);
+| options | With #options you can pass some options. These options provide for a quiet use of the inventory.  | Don't want to take damage while you have the inventory open? **#options(InventoryOptions.NO_DAMAGE)**.
+| type | With this method you can also use other inventories apart from CHEST. | You want a Hopper inventory? Just pass **#type(InventoryOpenerType.HOPPER)**.
+| preventClose | With this function you can prevent players from closing the inventory. | 
+| preventTransferData | If this method is used, data that has been cached is prevented from appearing on the next page. | 
+| share | The inventory is not divided by default. But if you want it to be split, use this method. | 
+| clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again.  |
