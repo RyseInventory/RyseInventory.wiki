@@ -27,11 +27,17 @@ Here is a list of the functions that do not need to be used:
 * **#preventTransferData**
 * **#share**
 * **#type**
+* **#titleHolder**
+* **#loadDelay**
+* **#loadTitle**
 
 To know what each function does and why you should use it, here is a table with a description. (v1.1.1)
 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
+| titleHolder  | This method is used in conjunction with loadTitle(). The title passed in #titleHolder(String) is the inventory title for a short time. After the time specified in #loadDelay() has elapsed, the original title will be loaded in #title(String).   | The placeholder title could look like this: **#titleHolder("Placeholder Title")**
+| loadTitle  | In this method you pass time and time type. After the time has expired, the original title is loaded.   | You want the title to load only after 5 Seconds? It could look like this: **#loadTitle(5, TimeSetting.SECONDS)**
+| loadDelay  | With this method, you specify the time and time type. After the time has expired, the content of the inventory is loaded.   | You want the content to load only after 5 Seconds? It could look like this: **#loadDelay(5, TimeSetting.SECONDS)**
 | rows  | with rows you can set how many rows the inventory should have. **Maximum** are 6 rows.   | Should it have one row? Then you pass **#rows(1)**.
 | size  | size is the same as rows. Only here you pass the total size of the inventory again, just like when creating an inventory  | You want an inventory with a size of 1 row? Pass **#size(9)**. A normal chest inventory always has **9 slots per row**. You can't somehow use 3 slots so #size(3).
 | title  | This function is self-evident. Just pass the inventory name.  | **#title("Main Inventory")**
