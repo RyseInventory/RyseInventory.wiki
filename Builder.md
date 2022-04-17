@@ -31,7 +31,7 @@ Here is a list of the functions that do not need to be used:
 * **#loadDelay**
 * **#loadTitle**
 
-To know what each function does and why you should use it, here is a table with a description. (v1.1.1)
+To know what each function does and why you should use it, here is a table with a description. (v1.7.0)
 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
