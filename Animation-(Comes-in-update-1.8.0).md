@@ -51,7 +51,7 @@ _Before we start animating an item, we need to know how the associated builder w
  * By calling the #loop() method, the animation runs infinitely. If the #loop() method is not called, the frame is run through and at the end the animation is stopped.
 
 ## How do I animate a title?
-_**Note that animating the title only works with an ENDER_CHEST or CHEST.**_
+_**Note that animating the title only works with an ENDER_CHEST, CHEST, DROPPER or DISPENSER**_
 
 _The way it works is the same as when you want to animate a name. The difference is that you don't have to specify an #item and #slot._
 
@@ -77,3 +77,25 @@ _Animating a Lore has the same structure, yet there are small differences betwee
 
  * In the title Animator, I decided to use the FULL_WORD animation style this time.
  * As we can see, we can see the complete lore. But the lore changes from left to right.
+
+## How to make an inventory slide animation?
+_Before we create a slide animation, we need to see what method is available._
+
+| Function  | Description | Example |
+| ------------- | ------------- | ------------- |
+| from  | With #from we define the starting point of the associated item.   | `#from(0)`
+| to  | With #from we define the endpoint of the associated item.   | `#to(7)`
+| item  | With #item we tell which item should be animated starting at 0 up to slot 7.   | `#item(IntelligentItem.empty(new ItemStack(Material.GRANITE))`
+| direction  | With #direction we say the animation style. There is every possibility, from horizontal left to right or from right to left. Vertical and diagonal.   | `#direction(AnimatorDirection.HORIZONTAL_RIGHT_LEFT)`
+| delay  | With delay we specify the delay until the animation should start. If we want to wait 5 seconds before the animation starts, we can pass the following:   | `#delay(5, TimeSetting.SECONDS)`
+| period  | With period we can adjust the speed. If we pass #period(1, TimeSetting.SECONDS), the item will be animated every second.   | `#period(1, TimeSetting.SECONDS)`
+| blockClickEvent  | With #blockClickEvent we prevent clicking on items during the animation.   | `#blockClickEvent()`
+| copy  | With #copy we can copy an already existing animation. Attention! If the animation contains a unique identification, it will not be copied..   | `#copy(Other SlideAnimation)`
+
+### _Possible example:_
+| Example  | Ingame |
+| ------------- | ------------- |
+| ![idea64_s8DzXv9vyK](https://user-images.githubusercontent.com/59345967/163846408-722fadd6-d997-42a7-89e2-59e85a98de5b.png) | ![SLIDE](https://user-images.githubusercontent.com/59345967/163846538-7d1dce94-254d-469d-91e2-46ac8bc87279.gif)
+
+ * The slide animation is created with #animation() in the RyseInventory Builder.
+ * In the provider you implement the init method with the SlideAnimation. Then you execute the animation.
