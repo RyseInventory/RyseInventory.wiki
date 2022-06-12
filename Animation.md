@@ -42,7 +42,7 @@ _Before we start animating an item, we need to know how the associated builder w
 ### _Possible example:_
 | Example  | Ingame |
 | ------------- | ------------- |
-| ![idea64_WlJEWOkDfB](https://user-images.githubusercontent.com/59345967/163731623-141ea755-63f7-4af8-af71-b06fc736d85e.png)   | ![FLASH_EXAMPLE](https://user-images.githubusercontent.com/59345967/163731702-afd78b71-cd22-406b-a426-437c7ad0231f.gif)
+| ![image](https://user-images.githubusercontent.com/59345967/173230687-16b2232e-16ce-40fa-8da9-8053882c9089.png)   | ![FLASH_EXAMPLE](https://user-images.githubusercontent.com/59345967/163731702-afd78b71-cd22-406b-a426-437c7ad0231f.gif)
 
  * As you can see, I still used #frame. You used the #color or #colors method to assign a color to the character before using #frame. Now we say in #frame the sequence of colors.
  * I have created the frame "ABCD". As a result, the name starts with AQUA then GOLD -> DARK_RED -> RED and then AQUA again.
@@ -58,7 +58,7 @@ _The way it works is the same as when you want to animate a name. The difference
 ### _Possible example:_
 | Example  | Ingame |
 | ------------- | ------------- |
-| ![idea64_2CiLtAjsKG](https://user-images.githubusercontent.com/59345967/163732639-54d74ea8-f07a-40b3-b945-1fcaf7ecc4b7.png) | ![WORD_BY_WORD_EXAMPLE](https://user-images.githubusercontent.com/59345967/163732623-7ed258a7-248e-47a5-91f5-dbea9c864d5d.gif)
+| ![image](https://user-images.githubusercontent.com/59345967/173230814-c55d803f-5994-433c-9777-2588d1f61566.png) | ![WORD_BY_WORD_EXAMPLE](https://user-images.githubusercontent.com/59345967/163732623-7ed258a7-248e-47a5-91f5-dbea9c864d5d.gif)
 
  * In the title Animator, I decided to use the WORD_BY_WORD animation style this time.
  * As you can see, the words come in animated from left to right, and with the color we wanted.
@@ -73,7 +73,7 @@ _Animating a Lore has the same structure, yet there are small differences betwee
 ### _Possible example:_
 | Example  | Ingame |
 | ------------- | ------------- |
-| ![idea64_IyHqHMqQyG](https://user-images.githubusercontent.com/59345967/163732950-f933bf77-5e08-413a-a3ec-a8022261fb73.png) | ![full_word](https://user-images.githubusercontent.com/59345967/163733032-68dbbd0f-0edf-491c-93cd-b0efac9b7573.gif)
+| ![image](https://user-images.githubusercontent.com/59345967/173231161-fbd31c54-0a19-448e-b562-fc2e8c1822ea.png) | ![full_word](https://user-images.githubusercontent.com/59345967/163733032-68dbbd0f-0edf-491c-93cd-b0efac9b7573.gif)
 
  * In the title Animator, I decided to use the FULL_WORD animation style this time.
  * As we can see, we can see the complete lore. But the lore changes from left to right.
