@@ -56,4 +56,5 @@ To know what each function does and why you should use it, here is a table with 
 | preventClose | With this function you can prevent players from closing the inventory. | 
 | preventTransferData | If this method is used, data that has been cached is prevented from appearing on the next page. | 
 | share | The inventory is not divided by default. But if you want it to be split, use this method. | 
-| clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again.  | close | With the Close method you can decide when the inventory should be closed automatically for which action.  |
+| close | With the Close method you can decide when the inventory should be closed automatically for which action. |
+| clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again. 
