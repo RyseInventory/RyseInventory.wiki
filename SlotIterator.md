@@ -39,3 +39,29 @@ _Here is again a table with all functions for a good overview._
 | addBlackList | The same as blackList only that here a single slot is passed.  |
 | endPosition | Specifies how far the SlotIterator should go. If this function is used, the **Pagination#setItemsPerPage()** specification is ignored.  |
 | type | Specifies how the elements should be placed. Either horizontally from left to right or vertically from top to bottom.  |
+
+## How to create a SlotIterator with a Pattern?
+**The pattern works only for EnderChests or Chests regardless of their size.**
+
+The familiar SlotIterator structure is hardly recognizable.
+
+* With the #define() method we specify the pattern. Every single line inside, represents one line in the inventory.
+* As you can see in the picture, we have only 3 lines. As a result, we have an inventory with 3 rows with 9 columns each.
+* With #attach() we enter a single frame. In this case O. With this we say, everywhere where an O is, an item should be placed.
+
+![image](https://user-images.githubusercontent.com/59345967/174129473-914a41c0-1691-46a6-88d7-3774b2611b1d.png)
+
+![jkl](https://user-images.githubusercontent.com/59345967/174130740-6428f8fc-5a2f-401f-bd55-b3c14f72491f.gif)
+
+* As you can see, 13 items were placed based on the pattern. (If we had said 5 items per side, there would have been only 5 items in the end. The item is then placed on the next page.)
+* If we calculate 13 / 6, because 13 items I add and 6 items per page, we get a value of 2.16. This results in 2 full pages and 1 page for the rest.
+
+_And that's all :) The pagination can now be built according to your wishes._
+
+_Here is again a table with all functions for a good overview._
+
+| Function  | Description |
+| ------------- | ------------- |
+| define | Rebuilds the pattern.   |
+| attach | This 'marks' a frame and thus you know where the items have to be placed.   |
+
