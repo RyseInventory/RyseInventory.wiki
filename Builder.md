@@ -25,7 +25,6 @@ Here is a list of the functions that do not need to be used:
 * **#options**
 * **#preventClose**
 * **#preventTransferData**
-* **#share**
 * **#type**
 * **#titleHolder**
 * **#loadDelay**
