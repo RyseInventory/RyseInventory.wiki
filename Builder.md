@@ -19,6 +19,7 @@ Here is a list of the functions that do not need to be used:
 * **#period**
 * **#closeAfter**
 * **#ignoreClickEvent**
+* **#ignoreEvents**
 * **#clearAndSafe**
 * **#identifier**
 * **#listener**
@@ -26,15 +27,18 @@ Here is a list of the functions that do not need to be used:
 * **#preventClose**
 * **#preventTransferData**
 * **#type**
+* **#fixedPageSize**
 * **#titleHolder**
 * **#loadDelay**
 * **#loadTitle**
 * **#close**
+* **#animation**
 
 To know what each function does and why you should use it, here is a table with a description. (v1.7.0)
 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
+| animation  | Used to create a slide animation. More about this under Animation.
 | titleHolder  | This method is used in conjunction with loadTitle(). The title passed in #titleHolder(String) is the inventory title for a short time. After the time specified in #loadDelay() has elapsed, the original title will be loaded in #title(String).   | The placeholder title could look like this: **#titleHolder("Placeholder Title")**
 | loadTitle  | In this method you pass time and time type. After the time has expired, the original title is loaded.   | You want the title to load only after 5 Seconds? It could look like this: **#loadTitle(5, TimeSetting.SECONDS)**
 | loadDelay  | With this method, you specify the time and time type. After the time has expired, the content of the inventory is loaded.   | You want the content to load only after 5 Seconds? It could look like this: **#loadDelay(5, TimeSetting.SECONDS)**
@@ -48,6 +52,7 @@ To know what each function does and why you should use it, here is a table with 
 | period | With this function you can change the period of the scheduler. The transfer takes place in seconds.  | If you want a scheduler that ticks only every 10 seconds you pass **#period(10)**.
 | closeAfter | With this function you can set after how many seconds the inventory should close automatically.   | Do you want the inventory to close after 1 minute? Pass **#closeAfter(60)**.
 | ignoreClickEvent | This method can be used to ignore already defined InventoryClickEvent.   | If the InventoryClickEvent is ignored, you can also take the items out of the inventory.
+| ignoreEvents | This method is used to disable individual events (e.g. InventoryDragEvent, because you want to be able to put the items dragged into the inventory).
 | identifier | With an identification you can get the inventory back later via the InventoryManager.  | If you want to give your inventory the ID "Test" it would look like this: **#identifier("Test")**. Through the manager you can get the inventory. **InventoryManager#getInventory(Object)**.
 | listener | With this function you can create your own events based on the inventory. Note that not all events will work.  | #listener(new EventCreator<>(InventoryClickEvent.class), Consumer);
 | options | With #options you can pass some options. These options provide for a quiet use of the inventory.  | Don't want to take damage while you have the inventory open? **#options(InventoryOptions.NO_DAMAGE)**.
@@ -56,4 +61,5 @@ To know what each function does and why you should use it, here is a table with 
 | preventTransferData | If this method is used, data that has been cached is prevented from appearing on the next page. | 
 | share | The inventory is not divided by default. But if you want it to be split, use this method. | 
 | close | With the Close method you can decide when the inventory should be closed automatically for which action. |
-| clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again. 
+| clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again.
+| fixedPageSize | WSets a page size. This can be opened by a player at any time regardless of the items. | #fixedPageSize(4) The player can now open 4 pages.
