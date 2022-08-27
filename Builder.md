@@ -33,12 +33,14 @@ Here is a list of the functions that do not need to be used:
 * **#loadTitle**
 * **#close**
 * **#animation**
+* **#enableAction**
 
 To know what each function does and why you should use it, here is a table with a description. (v1.7.0)
 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
 | animation  | Used to create a slide animation. More about this under Animation.
+| enableAction  | Can be used to e.g. allow SHIFT_CLICK as interaction instead of blocking it.
 | titleHolder  | This method is used in conjunction with loadTitle(). The title passed in #titleHolder(String) is the inventory title for a short time. After the time specified in #loadDelay() has elapsed, the original title will be loaded in #title(String).   | The placeholder title could look like this: **#titleHolder("Placeholder Title")**
 | loadTitle  | In this method you pass time and time type. After the time has expired, the original title is loaded.   | You want the title to load only after 5 Seconds? It could look like this: **#loadTitle(5, TimeSetting.SECONDS)**
 | loadDelay  | With this method, you specify the time and time type. After the time has expired, the content of the inventory is loaded.   | You want the content to load only after 5 Seconds? It could look like this: **#loadDelay(5, TimeSetting.SECONDS)**
