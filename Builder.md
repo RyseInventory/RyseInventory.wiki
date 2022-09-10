@@ -63,7 +63,6 @@ To know what each function does and why you should use it, here is a table with 
 | type | With this method you can also use other inventories apart from CHEST. | You want a Hopper inventory? Just pass **#type(InventoryOpenerType.HOPPER)**.
 | preventClose | With this function you can prevent players from closing the inventory. | 
 | preventTransferData | If this method is used, data that has been cached is prevented from appearing on the next page. | 
-| share | The inventory is not divided by default. But if you want it to be split, use this method. | 
 | close | With the Close method you can decide when the inventory should be closed automatically for which action. |
 | clearAndSafe | When the inventory is opened, the player inventory is saved and emptied. When the player closes the inventory, the data is loaded again.
 | fixedPageSize | WSets a page size. This can be opened by a player at any time regardless of the items. | #fixedPageSize(4) The player can now open 4 pages.
