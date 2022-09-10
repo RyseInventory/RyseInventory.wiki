@@ -16,7 +16,7 @@ _Don't forget to put the SlotIterator into pagination! More about this in the se
 
 _That's all! The standard SlotIterator is now ready :)_
 
-![](https://i.imgur.com/q7dVpJb.png)
+![image](https://user-images.githubusercontent.com/59345967/189478238-89788b88-d8da-46b9-947d-205f3d21aa79.png)
 
 ## How to create a more "advanced" SlotIterator?
 _This is an advanced SlotIterator. It doesn't look that advanced, does it?_
@@ -28,7 +28,7 @@ We have the structure of the standard SlotIterator. Only here we have optional f
 * The elements from start to end are set per page. If you have 7 items in the list and start from 10 to 15, there will be 5 items on the 1 page, regardless if you did **#setItemsPerPage(3)**.
 * When the SlotIterator has reached the end position, it starts again from the beginning until the end on the next page. It does this until all elements have been placed.
 
-![](https://i.imgur.com/7V6Q5Fp.png)
+![image](https://user-images.githubusercontent.com/59345967/189478264-aefa3704-cdd0-4634-b693-cab6c56b5a73.png)
 
 _Here is again a table with all functions for a good overview._
 
