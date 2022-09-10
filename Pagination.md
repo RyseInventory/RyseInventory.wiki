@@ -31,7 +31,7 @@ But you can also pass an **array**, or use the **Pagination#addItem** method.
 
 This is what a SlotIterator can look like. With **#slot(Integer)** we tell where it should start. With the **type** we say if **vertical** or **horizontal**. Furthermore there are also **#blackList()**, **#endPosition()** and **#override()**.
 
-![](https://i.imgur.com/q7dVpJb.png)
+![image](https://user-images.githubusercontent.com/59345967/189478238-89788b88-d8da-46b9-947d-205f3d21aa79.png)
 
 Don't forget to assign the SlotIterator to the Pagination.
 
@@ -42,7 +42,7 @@ _You need more information? Go to the SlotIterator topic or [click here](https:/
 
 ## Final code
 
-![](https://i.imgur.com/Gz8L9tC.png)
+![image](https://user-images.githubusercontent.com/59345967/189478429-86243f4c-0b7f-445c-a22d-a77dfd989775.png)
 
 Furthermore, there are still functions in the pagination. Here is a table with a description.
 
