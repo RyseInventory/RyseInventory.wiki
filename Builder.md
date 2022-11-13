@@ -35,12 +35,14 @@ Here is a list of the functions that do not need to be used:
 * **#close**
 * **#animation**
 * **#enableAction**
+* **#disableUpdateTask**
 
 To know what each function does and why you should use it, here is a table with a description. (v1.7.0)
 
 | Function  | Description | Example |
 | ------------- | ------------- | ------------- |
 | animation  | Used to create a slide animation. More about this under Animation.
+| disableUpdateTask  | Should be called if you do not implement the update method. This saves an unnecessary scheduler.
 | ignoredSlots  | Can be used to allow players to add or remove their own items in some places. | #ignoredSlots(0,1,2,3,4)
 | enableAction  | Can be used to e.g. allow SHIFT_CLICK as interaction instead of blocking it.
 | titleHolder  | This method is used in conjunction with loadTitle(). The title passed in #titleHolder(String) is the inventory title for a short time. After the time specified in #loadDelay() has elapsed, the original title will be loaded in #title(String).   | The placeholder title could look like this: **#titleHolder("Placeholder Title")**
